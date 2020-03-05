@@ -1,0 +1,1 @@
+https://docs.feathersjs.com/api/client/socketio.html#direct-connection
